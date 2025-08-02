@@ -1,0 +1,41 @@
+
+A detailed roadmap outlining the steps to successfully crack an Amazon interview:
+1. Understand the job description
+2. Research the company
+3. Prepare for behavioral questions
+4. Prepare for technical questions
+5. Practice problem-solving
+6. Review your past work and projects
+7. Prepare questions for the interviewer
+
+A list of 30 important Data Structures and Algorithms (DSA) questions:
+1. What is a data structure?
+2. Explain the difference between a stack and a queue.
+3. What is a linked list?
+4. Explain the concept of recursion.
+5. What is an algorithm?
+6. Explain the concept of Big O notation.
+7. What is a binary search tree?
+8. What is a hash table?
+9. What is depth-first search?
+10. What is breadth-first search?
+11. What is dynamic programming?
+12. What is a graph?
+13. What is a heap?
+14. What is a priority queue?
+15. What is a trie?
+16. What is a binary heap?
+17. What is a B-tree?
+18. What is a red-black tree?
+19. What is a AVL tree?
+20. What is a splay tree?
+21. What is a suffix tree?
+22. What is a radix tree?
+23. What is a k-d tree?
+24. What is a union-find data structure?
+25. What is a bloom filter?
+26. What is a LRU cache?
+27. What is a skip list?
+28. What is a quadtree?
+29. What is a B+ tree?
+30. What is a Fenwick tree?
