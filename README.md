@@ -1,103 +1,80 @@
-🧠 TerminalGPT-AutoCoder
-TerminalGPT-AutoCoder is a command-line automation assistant that transforms natural language prompts into fully executable Python code. It intelligently enhances prompts, generates reliable code, installs dependencies, and runs the script—all in one seamless workflow.
+# 🧠 Terminal-AI: Natural Language Powered Automation in Terminal
 
-📌 Overview
-This tool bridges the gap between human language and terminal automation using the power of GPT-3.5 and GPT-4 through LangChain. Designed for developers, testers, and automation enthusiasts, it simplifies scripting tasks by interpreting natural language commands and executing them as Python scripts with full error handling and minimal memory persistence.
+## 📌 Overview
+**Terminal-AI** is an intelligent automation tool that turns natural language commands into executable Python scripts. Using GPT-3.5 and GPT-4 via LangChain, it streamlines coding tasks by enhancing prompts and generating scripts on the fly — making terminal usage more accessible and AI-powered.
 
-✨ Features
-🗣 Natural Language Automation – Start with a plain English prompt.
+---
 
-🔧 Prompt Enhancement – Refined using GPT-3.5 with LangChain templates.
+## ✨ Features
 
-🧠 Code Generation – Python code created via GPT-4.
+- 🔹 **Natural Language to Code**: Converts user prompts into working Python scripts using GPT-4.
+- 🔹 **Prompt Enhancement**: Uses LangChain with GPT-3.5 to refine user input for better code quality.
+- 🔹 **Self-Healing Execution**: Detects and installs missing libraries, then re-executes the code automatically.
+- 🔹 **Short-Term Memory**: Maintains a minimal chat history in a JSON file to keep the interaction efficient and relevant.
+- 🔹 **Human Intervention Support**: If the generated code fails or gets stuck, it requests additional input from the user and resumes execution.
+- 🔹 **Modular & Extensible**: Easy to maintain and expand with separate logic for prompt handling, memory, and execution.
 
-⚙️ Auto Execution – Script is saved and run from a temporary file.
+---
 
-📦 Smart Dependency Handling – Detects and installs missing libraries automatically.
+## ⚙️ Installation
 
-🧾 Minimal Memory – Last interaction is stored in a JSON file; older ones are discarded.
-
-🧍 Human-in-the-Loop – Requests manual input when code hangs or fails to complete.
-
-🛡 Safe & Modular – Sandbox-style design avoids code clutter and keeps the system clean.
-
-⚙️ Installation
-bash
-Copy
-Edit
-git clone https://github.com/yourusername/TerminalGPT-AutoCoder.git
-cd TerminalGPT-AutoCoder
+```bash
+git clone https://github.com/yourusername/terminal-ai.git
+cd terminal-ai
 pip install -r requirements.txt
-Create a .env file with your OpenAI API key:
+Make sure you have your OpenAI API key stored in a .env file:
 
-ini
+env
 Copy
 Edit
-OPENAI_API_KEY=your-key-here
-🚀 Usage Instructions
-Run the tool:
-
+OPENAI_API_KEY=your_openai_api_key
+▶️ Usage Instructions
 bash
 Copy
 Edit
-python main.py
-Enter your task in natural language (e.g., “Download all image links from a webpage”).
+python3 main.py
+Enter your command in plain English.
 
-The system will:
+Let GPT-3.5 enhance the prompt via LangChain.
 
-Enhance your prompt using GPT-3.5 via LangChain.
+Watch GPT-4 generate and execute the Python code.
 
-Generate executable Python code using GPT-4.
+If any error occurs, the system will auto-resolve or ask for your input.
 
-Save and run the code.
-
-Install missing dependencies if needed.
-
-Prompt you if the code cannot continue without help.
-
-The most recent interaction is saved in a lightweight JSON file for future reference or debugging.
-
-🧱 Architecture
-plaintext
+🧩 Architecture
+pgsql
 Copy
 Edit
-User Prompt
-   ↓
-LangChain (GPT-3.5) – Prompt Enhancement
-   ↓
-LangChain (GPT-4) – Code Generation
-   ↓
-Temp File Creation & Execution
-   ↓
-Error Handling (Auto Install + Retry)
-   ↓
-Minimal Memory via JSON (Last Turn Only)
-   ↓
-Manual Input if Needed
-🧰 Technologies Used
-Python 3.8+
+User Input ➡️ Prompt Enhancer (GPT-3.5 + LangChain)
+           ➡️ GPT-4 Code Generator
+           ➡️ Temp File Executor
+           ➡️ Auto Dependency Installer (on ImportError)
+           ➡️ JSON Memory Storage
+           ↳ Human Input Fallback if needed
+🧪 Technologies Used
+🔷 Python 3.10+
 
-LangChain – Prompt management and memory wrapper
+🔷 OpenAI GPT-3.5 & GPT-4 APIs
 
-OpenAI GPT-3.5 & GPT-4
+🔷 LangChain
 
-dotenv – For managing API keys
+🔷 JSON-based memory
 
-subprocess, tempfile, os – For secure script execution
-
-JSON – Lightweight custom memory
+🔷 dotenv, subprocess, tempfile
 
 🤝 Contribution Guidelines
-We welcome contributions! To get started:
+Fork the repo and create your branch.
 
-Fork this repository.
+Write clear, concise commits.
 
-Create a new branch for your feature/fix.
+Make sure code is modular and well-commented.
 
-Submit a pull request with a clear description.
+Create a pull request with proper documentation.
 
-For major changes, open an issue first to discuss.
+📄 License
+This project is licensed under the MIT License.
 
-All contributions should follow PEP8 guidelines and include tests where applicable.
 
-MIT License – use freely, but credit the project if shared.
+
+
+Make sure you have your OpenAI API key stored in a .env file:
