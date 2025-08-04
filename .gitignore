@@ -1,0 +1,18 @@
+# Virtual environments
+env/
+venv/
+myenv/
+flask_venv/
+ENV/
+.venv/
+
+# Environment variables with secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Chat history (optional - you might want to keep this)
+chat_history.json
